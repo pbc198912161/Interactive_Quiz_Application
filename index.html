@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="start-screen">
+    <div class="start-box">
+      <h1>Interactive Quiz App</h1>
+      <p>10 questions on Web Development basics.<br>You have 20 seconds per question.</p>
+      <input type="text" id="player-name" placeholder="Enter your name" maxlength="20" />
+      <button onclick="startQuiz()">Start Quiz</button>
+    </div>
+  </div>
+  <div id="quiz-screen" class="hidden">
+
+    <div class="top-bar">
+      <span id="player-label">Player</span>
+      <span id="q-number">Question 1 of 10</span>
+      <span id="score-label">Score: 0</span>
+    </div>
+
+    <div class="progress-bar-wrap">
+      <div id="progress-bar"></div>
+    </div>
+
+    <div class="quiz-box">
+
+      <div class="question-meta">
+        <span id="category-badge">Category</span>
+        <span id="timer-display">⏱ 20s</span>
+      </div>
+
+      <h2 id="question-text">Question goes here?</h2>
+
+      <div id="options-list">
+      </div>
+
+      <div id="feedback" class="feedback hidden">
+      </div>
+
+    </div>
+
+    <button id="next-btn" class="hidden" onclick="nextQuestion()">Next →</button>
+
+  </div>
+  <div id="result-screen" class="hidden">
+    <div class="result-box">
+      <div id="result-emoji">🎉</div>
+      <h2 id="result-heading">Well Done!</h2>
+      <p id="result-sub">You completed the quiz.</p>
+
+      <div class="score-summary">
+        <div>
+          <strong id="final-score">0</strong>
+          <span>out of 10</span>
+        </div>
+        <div>
+          <strong id="final-pct">0%</strong>
+          <span>accuracy</span>
+        </div>
+        <div>
+          <strong id="time-taken">0s</strong>
+          <span>total time</span>
+        </div>
+      </div>
+
+      <div class="result-details">
+        <span class="correct-tag" id="correct-count">✓ 0 Correct</span>
+        <span class="wrong-tag" id="wrong-count">✗ 0 Wrong</span>
+      </div>
+
+      <button onclick="restartQuiz()">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
