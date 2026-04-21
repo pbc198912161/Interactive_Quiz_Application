@@ -50,3 +50,6 @@ An Interactive Quiz Application built using vanilla HTML, CSS, and JavaScript. U
 
 ## Output Screenshots
 <!-- Paste your screenshots below -->
+<img width="1920" height="1080" alt="Screenshot 2026-04-21 135127" src="https://github.com/user-attachments/assets/0b1a898f-c64e-45b5-81e8-4d6e5d9d5308" />
+<img width="1920" height="1080" alt="Screenshot 2026-04-21 135053" src="https://github.com/user-attachments/assets/cd859029-10bf-459b-bb67-8e93e7f9f693" />
+<img width="1920" height="1080" alt="Screenshot 2026-04-21 135026" src="https://github.com/user-attachments/assets/22f6a22d-9f2e-4d65-b551-5f2954a98703" />
